@@ -39,6 +39,6 @@ module tt_um_deco7seg (
         assign uio_out = 8'b0; 
 
   // List all unused inputs to prevent warnings
-                  wire _unused = &{ena, clk, rst_n, un_in[7:4], uio_in};
+    wire _unused = &{ena, clk, rst_n, ui_in[7:4], uio_in};
 
 endmodule
